@@ -1,0 +1,20 @@
+{
+  "name": "pycpd",
+  "package": "pycpd",
+  "version": "1.0.0",
+  "title": "مكتبة pycpd — مكتبة pycpd للغة APL للغة APL",
+  "description": "مكتبة pycpd للغة APL. كلمات عربية للغة APL تلف حزمة pycpd.",
+  "entry": "pycpd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pycpd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pycpd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pycpd"
+}
