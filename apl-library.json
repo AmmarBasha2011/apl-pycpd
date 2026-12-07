@@ -2,7 +2,7 @@
   "name": "pycpd",
   "package": "pycpd",
   "version": "1.0.0",
-  "title": "مكتبة pycpd — مكتبة pycpd للغة APL للغة APL",
+  "title": "مكتبة pycpd للغة APL",
   "description": "مكتبة pycpd للغة APL. كلمات عربية للغة APL تلف حزمة pycpd.",
   "entry": "pycpd_funcs.py",
   "license": "PSF-2.0",
